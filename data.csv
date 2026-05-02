@@ -1,0 +1,11 @@
+date,region,revenue,category
+2024-01-05,North,1500,Electronics
+2024-01-07,South,,Clothing
+2024-01-10,North,2300,Electronics
+2024-01-12,East,800,Clothing
+2024-01-15,South,1200,Electronics
+2024-01-18,,950,Clothing
+2024-01-20,North,3100,Electronics
+2024-01-22,East,,Clothing
+2024-01-25,South,1750,Electronics
+2024-01-28,North,2200,Clothing
